@@ -5,6 +5,7 @@ weight of each part (bobbin, primary, secondary...) from the weights the worksho
 gives the total and selling price, live as you type.
 
 **Live demo:** https://peejay-demo-lqpz.onrender.com
+**Demo login:** password `peejay1234` (dummy data only)
 
 ![Clients](docs/screenshots/1-clients.png)
 ![Costing sheet](docs/screenshots/2-sheet.png)
