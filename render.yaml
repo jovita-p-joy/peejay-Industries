@@ -1,0 +1,16 @@
+# Render Blueprint for the public demo (made-up data only). See "Putting the demo online" in the README.
+services:
+  - type: web
+    name: peejay-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/version
+    envVars:
+      - key: PEEJAY_ENV
+        value: production
+      - key: DEMO_SEED
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_PASSWORD_HASH
+        sync: false   # you type this in the Render dashboard; make it with: python backend/make_password_hash.py

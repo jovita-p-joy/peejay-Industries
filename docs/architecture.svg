@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" fill="#ffffff"/>
+  <text x="500" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Peejay: how the pieces fit together</text>
+
+  <!-- browser -->
+  <rect x="20" y="95" width="200" height="150" rx="14" fill="#f5f3ff" stroke="#6d5ef0" stroke-width="2"/>
+  <text x="120" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#312e81">Browser</text>
+  <text x="120" y="156" text-anchor="middle" font-size="13" fill="#334155">React screens (Vite)</text>
+  <text x="120" y="178" text-anchor="middle" font-size="12" fill="#475569">clients, products, search,</text>
+  <text x="120" y="196" text-anchor="middle" font-size="12" fill="#475569">costing sheet, print / PDF</text>
+  <text x="120" y="222" text-anchor="middle" font-size="12" fill="#475569">recycle bin, attributes</text>
+
+  <!-- backend -->
+  <rect x="320" y="55" width="360" height="245" rx="14" fill="#faf5ff" stroke="#6d5ef0" stroke-width="2"/>
+  <text x="500" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#312e81">FastAPI backend</text>
+  <rect x="340" y="95" width="320" height="42" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+  <text x="500" y="121" text-anchor="middle" font-size="13" fill="#334155">Login: hashed password, signed token, lockout</text>
+  <rect x="340" y="147" width="320" height="42" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+  <text x="500" y="173" text-anchor="middle" font-size="13" fill="#334155">Clients, products, attributes, recycle bin</text>
+  <rect x="340" y="199" width="320" height="42" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+  <text x="500" y="225" text-anchor="middle" font-size="13" fill="#334155">Search: the database counts, sorts and pages</text>
+  <rect x="340" y="251" width="320" height="38" rx="8" fill="#ede9fe" stroke="#8b5cf6"/>
+  <text x="500" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#4c1d95">Costing engine: weights → values → totals</text>
+
+  <!-- database -->
+  <rect x="770" y="95" width="215" height="150" rx="14" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="877" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">Database</text>
+  <text x="877" y="156" text-anchor="middle" font-size="13" fill="#334155">SQLite (PostgreSQL-ready)</text>
+  <text x="877" y="182" text-anchor="middle" font-size="12" fill="#475569">clients · products</text>
+  <text x="877" y="200" text-anchor="middle" font-size="12" fill="#475569">versions · attributes</text>
+  <text x="877" y="224" text-anchor="middle" font-size="12" fill="#475569">upgrades itself on start</text>
+
+  <!-- arrows, top row -->
+  <line x1="222" y1="170" x2="318" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="270" y="158" text-anchor="middle" font-size="12" fill="#475569">/api (JSON)</text>
+  <line x1="682" y1="170" x2="768" y2="170" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="725" y="158" text-anchor="middle" font-size="12" fill="#475569">SQLAlchemy</text>
+
+  <!-- excel importer row -->
+  <rect x="20" y="395" width="200" height="105" rx="14" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+  <text x="120" y="428" text-anchor="middle" font-size="16" font-weight="700" fill="#92400e">Old Excel files</text>
+  <text x="120" y="454" text-anchor="middle" font-size="12" fill="#475569">.xlsx and .xls, about 10 years</text>
+  <text x="120" y="474" text-anchor="middle" font-size="12" fill="#475569">only ever read, never changed</text>
+
+  <rect x="320" y="380" width="360" height="135" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="500" y="408" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">Excel importer (command line)</text>
+  <text x="500" y="436" text-anchor="middle" font-size="12" fill="#334155">finds sections by their labels, not fixed cells</text>
+  <text x="500" y="456" text-anchor="middle" font-size="12" fill="#334155">dry run first; writes import_report.csv</text>
+  <text x="500" y="476" text-anchor="middle" font-size="12" fill="#334155">checks each sheet's total against Excel's</text>
+  <text x="500" y="496" text-anchor="middle" font-size="12" fill="#334155">skips files it has already imported</text>
+
+  <line x1="222" y1="447" x2="318" y2="447" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="270" y="435" text-anchor="middle" font-size="12" fill="#475569">read</text>
+
+  <!-- importer reuses the costing engine -->
+  <line x1="500" y1="378" x2="500" y2="302" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="512" y="345" font-size="12" fill="#6d28d9">same calculations</text>
+
+  <!-- importer writes to the database -->
+  <polyline points="682,447 877,447 877,247" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="890" y="330" font-size="12" fill="#475569">writes only with</text>
+  <text x="890" y="346" font-size="12" fill="#475569">--commit</text>
+
+  <!-- demo strip -->
+  <rect x="20" y="545" width="965" height="38" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="502" y="569" text-anchor="middle" font-size="13" fill="#334155">Online demo: one Docker image (screens + backend) on Render, started with made-up data only</text>
+</svg>

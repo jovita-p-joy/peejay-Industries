@@ -1,0 +1,4 @@
+# Copy this file to private_words.txt (git ignores that one) and list real client names,
+# one per line. check_before_push.py then refuses to pass if any appears anywhere in the project.
+Some Real Client Ltd
+Another Customer

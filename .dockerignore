@@ -1,0 +1,26 @@
+# Real data and secrets: these must never be committed
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.xlsm
+import_report*.csv
+.env
+.env.*
+
+scripts/private_words.txt
+
+# Build output and caches
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# your list of real names for scripts/check_before_push.py
+scripts/private_words.txt
+.git
+docs/

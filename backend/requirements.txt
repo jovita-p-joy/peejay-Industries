@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+pyjwt
+openpyxl
+xlrd
