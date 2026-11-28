@@ -4,7 +4,12 @@ A web app that replaces a folder of ten years of Excel costing files. For every 
 weight of each part (bobbin, primary, secondary...) from the weights the workshop measures, adds wastage and rates, and
 gives the total and selling price, live as you type.
 
-**Live demo:** <!-- add the link here after deploying, and the demo password -->
+**Live demo:** https://peejay-demo-lqpz.onrender.com
+
+![Clients](docs/screenshots/1-clients.png)
+![Costing sheet](docs/screenshots/2-sheet.png)
+![Search](docs/screenshots/3-search.png)
+![How a value was worked out](docs/screenshots/4-explain.png)
 
 <!-- screenshots: put images in docs/screenshots and add them here, for example:
 ![Client page](docs/screenshots/client-page.png) -->
